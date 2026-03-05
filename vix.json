@@ -1,0 +1,26 @@
+{
+  "name": "interval_tree",
+  "namespace": "gaspardkirira",
+  "version": "0.1.0",
+  "type": "header-only",
+  "include": "include",
+  "license": "MIT",
+  "description": "Interval tree for fast point and range overlap queries in modern C++.",
+  "keywords": [
+    "cpp",
+    "interval-tree",
+    "range-query",
+    "overlap-detection",
+    "data-structures",
+    "algorithms",
+    "header-only",
+    "vix"
+  ],
+  "repository": "https://github.com/Gaspardkirira/interval_tree",
+  "authors": [
+    {
+      "name": "Gaspard Kirira",
+      "github": "Gaspardkirira"
+    }
+  ]
+}
